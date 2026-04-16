@@ -1,4 +1,4 @@
-# Genderize Classification API
+# HNG Backend Stage 0 Task Genderize Classification API
 
 A FastAPI service that integrates with the [Genderize API](https://genderize.io) to classify names.
 
@@ -10,8 +10,20 @@ A FastAPI service that integrates with the [Genderize API](https://genderize.io)
 - Handles edge cases: missing name, invalid type, no prediction
 - CORS enabled (Access-Control-Allow-Origin: *)
 
+## Requirements
+- Python 3.11 or newer
+- `fastapi==0.110.0`
+- `uvicorn==0.29.0`
+- `httpx==0.27.0`
+
+Install dependencies with:
+
+```bash
+pip install -r requirements.txt
+```
+
 ## Success Response
-`json
+```json
 {
   "status": "success",
   "data": {
@@ -23,3 +35,4 @@ A FastAPI service that integrates with the [Genderize API](https://genderize.io)
     "processed_at": "2026-04-01T12:00:00Z"
   }
 }
+```
